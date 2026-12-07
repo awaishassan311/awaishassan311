@@ -1,53 +1,35 @@
 # Awais Hassan
 
-Full Stack Developer with 6 years of hands-on web development experience across academic, professional, public, and client projects.
+**Full Stack Developer | React, Next.js, TypeScript, Node.js**
 
-I build business websites, company profiles, dashboards, marketplaces, ecommerce stores, and full-stack web applications.
+I have 4+ years of professional experience building and maintaining production web applications for US-based clients. My work spans responsive interfaces, REST APIs, authentication, and cloud deployments.
 
-My main stack includes React, Next.js, TypeScript, Node.js, Express, MongoDB, Firebase, Tailwind CSS, REST APIs, and Vercel deployment.
+[Portfolio](https://www.awaishassan.site/) / [Resume](https://www.awaishassan.site/Awais_Hassan_Full_Stack_Developer.pdf) / [LinkedIn](https://www.linkedin.com/in/awais-hassan-bilal-a7908017b/) / [Email](mailto:awaishassan.works@gmail.com)
 
-## What I Build
+Based in Rawalpindi, Pakistan. Open to remote roles with US time zone overlap.
 
-- Full-stack web applications with clean UI, authentication, dashboards, and API integrations
-- Business and company profile websites focused on performance, responsive design, and conversion
-- Ecommerce stores, marketplaces, auction platforms, and admin panels
-- React and Next.js frontends connected to Node.js, Express, MongoDB, Firebase, and third-party services
+## Selected Work
 
-## Featured Work
+| Project | What it demonstrates | Links |
+| --- | --- | --- |
+| **Sardar Trader** | Client e-commerce storefront and staff dashboard for an electronics retailer. Product variants, cart and checkout, CSV catalog imports, and order operations. Built with Next.js, TypeScript, and MySQL. Private source. | [Live storefront](https://sardartrader.pk/) / [Case study](https://www.awaishassan.site/projects/sardar-trader) |
+| **Tooloto** | Multilingual utilities for PDFs, images, audio, and text. Supported tools process files in the browser, and an admin workspace manages translated content. Built with Next.js, Web Workers, Prisma, and PostgreSQL. | [Live app](https://www.tooloto.com/) / [Case study](https://www.awaishassan.site/projects/toolhub) |
+| **Real Estate Platform** | Property search and listing pages backed by sample data, with a separate Express API for authentication and profile management. Built with Next.js, TypeScript, Sequelize, and PostgreSQL. | [Live frontend](https://real-estate-one-snowy.vercel.app/) / [Source code](https://github.com/awaishassan311/real-estate) / [Case study](https://www.awaishassan.site/projects/real-estate-platform) |
 
-| Project | Type | Tech Stack | Links |
-| --- | --- | --- | --- |
-| Real Estate Platform | Property marketplace with listings, authentication, and admin features | Next.js, TypeScript, React, Express | [Repo](https://github.com/awaishassan311/real-estate) - [Live](https://real-estate-one-snowy.vercel.app) |
-| Pak Auction | Real-time auction and bidding platform | React, Node.js, Express, MongoDB, Socket.IO | [Repo](https://github.com/awaishassan311/Pak-Auction-) - [Live](https://pak-auction.vercel.app) |
-| Auction System | MERN auction management app with users, bids, and admin workflows | React, Express, MongoDB, JWT | [Repo](https://github.com/awaishassan311/pak-auction-system) - [Live](https://pak-auction-system-frontend.vercel.app) |
-| Project Management System | Dashboard-style project management interface | React, Vite, Tailwind CSS, Ant Design | [Repo](https://github.com/awaishassan311/Oval-Project-Management-system) |
-| Business Website Template | Company profile and software studio website | React, Tailwind CSS, Vite | [Repo](https://github.com/awaishassan311/web-studio-company) - [Live](https://web-studio-software-company.vercel.app) |
-| Firebase Todo App | Real-time task app with cloud data sync | React, Firebase, Redux Toolkit, SCSS | [Repo](https://github.com/awaishassan311/redstar_test) - [Live](https://redstar-test-todolist-firebase.vercel.app) |
+### In Development
 
-## Private Client Work
+**Dead Market** is a private B2B marketplace for surplus inventory. The development build covers business verification, listing review, offer negotiation, and fulfillment. It uses a Next.js frontend, a separate Express API, and a BullMQ worker backed by PostgreSQL and Redis. [Case study](https://www.awaishassan.site/projects/dead-market)
 
-### Next.js Ecommerce Store
+## Experience
 
-Recently built a complete ecommerce store for a client using Next.js. The source code is private due to client confidentiality, but the work includes product browsing, responsive storefront pages, cart and checkout flow, admin/product management, and production deployment.
+- **Genesis Engineering (2023-present).** Promoted from MERN Stack Developer to Full Stack Developer in 2025. I build React and Next.js features backed by Node.js, Django, and .NET Razor Pages and support testing and cloud releases.
+- **Corpela Inc (2025-2026, remote contract).** Built React and TypeScript interfaces and Node.js APIs for US clients in a distributed team.
+- **BCD Apps (2022).** Turned Figma designs into responsive e-commerce pages and maintained live client sites.
 
-This private project is represented here as experience only; public demo work and open-source repositories show the related technical skills.
+## Technical Toolkit
 
-## Tech Stack
+- **Frontend:** React, Next.js, TypeScript, Redux, Tailwind CSS
+- **Backend and data:** Node.js, Express, Django, .NET Razor Pages, PostgreSQL, MySQL, MongoDB, Redis
+- **Testing and delivery:** Jest, Playwright, Docker, AWS (EC2 and S3), GitHub Actions, Vercel
 
-**Frontend:** React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, Ant Design  
-**Backend:** Node.js, Express.js, REST APIs, JWT authentication  
-**Database and Services:** MongoDB, Firebase, Firestore, EmailJS  
-**Tools:** Git, GitHub, Vercel, npm, ESLint, Vite, Create React App  
-
-## Current Focus
-
-- Building production-ready Next.js applications
-- Improving full-stack architecture, API quality, and dashboard workflows
-- Turning client and business requirements into polished web products
-
-## Contact
-
-Open to full-stack development roles, freelance projects, and long-term web application work.
-
-- GitHub: [awaishassan311](https://github.com/awaishassan311)
-- Portfolio: [My Portfolio](https://my-portfolio-flame-delta.vercel.app)
+Bachelor of Software Engineering, NUML. Meta Front-End and Back-End Developer Professional Certificates.
