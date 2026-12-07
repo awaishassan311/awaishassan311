@@ -15,21 +15,7 @@ Based in Rawalpindi, Pakistan. Open to remote roles with US time zone overlap.
 | **Sardar Trader** | Client e-commerce storefront and staff dashboard for an electronics retailer. Product variants, cart and checkout, CSV catalog imports, and order operations. Built with Next.js, TypeScript, and MySQL. Private source. | [Live storefront](https://sardartrader.pk/) / [Case study](https://www.awaishassan.site/projects/sardar-trader) |
 | **Tooloto** | Multilingual utilities for PDFs, images, audio, and text. Supported tools process files in the browser, and an admin workspace manages translated content. Built with Next.js, Web Workers, Prisma, and PostgreSQL. | [Live app](https://www.tooloto.com/) / [Case study](https://www.awaishassan.site/projects/toolhub) |
 | **Real Estate Platform** | Property search and listing pages backed by sample data, with a separate Express API for authentication and profile management. Built with Next.js, TypeScript, Sequelize, and PostgreSQL. | [Live frontend](https://real-estate-one-snowy.vercel.app/) / [Source code](https://github.com/awaishassan311/real-estate) / [Case study](https://www.awaishassan.site/projects/real-estate-platform) |
-
-### Dead Market | B2B Surplus Inventory Marketplace
-
-**In development** / **Private source**
-
-Dead Market helps brands sell excess inventory in bulk to verified merchants. The development build includes separate workflows for sellers, buyers, and platform administrators.
-
-- **Sellers** submit stock for moderation, negotiate offers, accept agreements, and record dispatch.
-- **Buyers** browse listings, submit offers and counteroffers, accept agreements, and confirm receipt.
-- **Administrators** review business verification (KYB), approve listings and versioned agreements, and resolve fulfillment issues.
-- **Architecture** includes a Next.js frontend, a separate Express API, and a background worker for listing expiry and overdue-deal reminders.
-
-**Stack:** Next.js, TypeScript, Express, PostgreSQL, Redis, BullMQ, Docker
-
-[View case study](https://www.awaishassan.site/projects/dead-market)
+| **Dead Market** | B2B surplus inventory marketplace with buyer, seller, and admin workflows for business verification (KYB), moderated listings, offer negotiation, versioned agreements, and fulfillment. Built with Next.js, TypeScript, Express, PostgreSQL, Redis, BullMQ, and Docker. **In development.** Private source. | [Case study](https://www.awaishassan.site/projects/dead-market) |
 
 ## Experience
 
